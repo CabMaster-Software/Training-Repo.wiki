@@ -16,18 +16,17 @@ Welcome to the Training-Repo wiki!
 
 > See: [Exporting from CabMaster](./Exporting-From-CabMaster)
 
+
+5. Staging Changes and undoing changes
+
+> See: [Staging Changes](./Staging-changes)
+
 6. Committing Changes
 
 > See: [Committing Changes](./Committing-Changes)
-
-5. Staging Changes
-
-> See: [Staging Changes](./Staging-changes)
 
 7. Pushing changes
 
 8. Creating a pull request
 
 9. Merging a pull Request
-
-10. Undoing Changes
