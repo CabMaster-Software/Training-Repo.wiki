@@ -5,7 +5,7 @@
 1. Open the webpage of the project you wish to clone 
     >Click [here](https://github.com/CabMaster-Software/Training-Repo/) to open the training repository
 
-2. Copy the URL for the repository using the https selection:  
+2. Copy the URL for the repository using the https selection in the "code" droplist:  
  
 ![image](https://user-images.githubusercontent.com/69665113/141710205-f32c750a-e1ec-4da5-abc7-ac8b82a9d126.png)
 
