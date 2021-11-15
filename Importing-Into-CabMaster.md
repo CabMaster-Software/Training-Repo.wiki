@@ -82,3 +82,5 @@ an example of such script is below:
 
 ## Importing into an existing setup
 
+when importing into an existing setup follow the steps above, if no answers, sections or cabinets were deleted you can skip the step of creating blank qils, however if there were deletions it is important to start with blank libraries as the QAS scripts only support merging.
+
