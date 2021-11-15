@@ -24,3 +24,7 @@
 6. Hit clone!
 
 Navigating to the folder you selected will now contain the files from the repository.
+
+
+![example3](https://user-images.githubusercontent.com/69665113/141863439-bdc8b371-eacf-4fdd-be9a-f4f2a4c9a075.gif)
+> Steps 1-6
