@@ -20,5 +20,8 @@ To move the committed changes to the remote repository you need to [push your ch
 > if using CabMaster Make sure the issue id is in the commit message
 > if the issue is connected to a git hub issue use a closing keyword to link it to the issue (close, closes, closed, fix, fixes, fixed, resolve, resolves, resolved) e.g fixes #11
 
-3. Commit the changes
 ![image](https://user-images.githubusercontent.com/69665113/141869870-236b3274-8184-4926-bc07-cdf41be5f998.png)
+
+4. Commit the changes
+
+![image](https://user-images.githubusercontent.com/69665113/141869926-c3b78f98-0921-4059-a2f2-a03da2975aef.png)
