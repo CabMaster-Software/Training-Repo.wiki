@@ -12,7 +12,7 @@ To save the exported settings as defaults the save as default button can be used
 ```
 1000000111000001111011111
 ```
-
+> ❗ Make sure you have the right branch checked out when exporting
 
 ## Changing a Cabinet
 
