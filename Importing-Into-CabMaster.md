@@ -54,7 +54,7 @@ Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO 
 You can achieve this by copying a blank library (qil) into the same structure as xml with the following differences:
 
 
-<b> CabMaster:</b>
+### CabMaster:
 
 Sublibraries are stored in xml in the following pattern:
 
@@ -70,7 +70,7 @@ When re-creating the libraries the library needs to be placed in the following p
 
 
 
-<b> ShapeMaster:</b>
+### ShapeMaster:
 
 Sublibraries are stored in xml in the following pattern:
 
