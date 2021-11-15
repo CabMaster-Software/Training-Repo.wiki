@@ -14,9 +14,15 @@ Welcome to the Training-Repo wiki!
 
 4. Exporting from CabMaster
 
-5. Commiting Changes
+> See: [Exporting from CabMaster](./Exporting-From-CabMaster)
 
-6. Staging Changes
+6. Committing Changes
+
+> See: [Committing Changes](./Committing-Changes)
+
+5. Staging Changes
+
+> See: [Staging Changes](./Staging-changes)
 
 7. Pushing changes
 
