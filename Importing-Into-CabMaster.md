@@ -3,7 +3,7 @@
 ## Importing From Scratch
 Once you have cloned the initial files from GitHub, a new library will need to be created for each library.
 
-You can achieve this by copying a blank library into the same structure as xml with the following differences:
+You can achieve this by copying a blank library (qil) into the same structure as xml with the following differences:
 
 
 
