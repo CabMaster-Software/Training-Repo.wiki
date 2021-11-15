@@ -10,6 +10,7 @@ Welcome to the Training-Repo wiki!
 > See: [Importing into CabMaster](./Importing-Into-CabMaster)
 
 3. Creating a Branch
+> See: [Importing into CabMaster](./Creating-A-Branch)
 
 4. Exporting from CabMaster
 
