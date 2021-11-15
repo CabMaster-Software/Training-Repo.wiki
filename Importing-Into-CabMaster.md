@@ -7,9 +7,7 @@ You can achieve this by copying a blank library (qil) into the same structure as
 
 
 
-<details>
- <summary>**CabMaster:**</summary>
-
+<details> <summary><b> CabMaster:</b></summary>
 
 Sublibraries are stored in xml in the following pattern:
 
@@ -23,6 +21,20 @@ When re-creating the libraries the library needs to be placed in the following p
 
 ./Library/CM-Cabinets/Parts.Qil
 
+</details>
+
+<details> <summary><b> ShapeMaster:</b></summary>
+
+Sublibraries are stored in xml in the following pattern:
+
+./Library/System/SubLib/LibraryName/LibraryName.xml
+e.g the parts library:
+
+Library/System/SubLib/SM-Flaps/SM-Flaps.xml
+
+When re-creating the libraries the library needs to be placed in the following pattern:
+
+Library/System/SubLib/SM-Flaps.qil
 </details>
 
 
