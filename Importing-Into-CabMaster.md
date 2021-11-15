@@ -54,8 +54,7 @@ Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO 
 You can achieve this by copying a blank library (qil) into the same structure as xml with the following differences:
 
 
-
-<details> <summary><b> CabMaster:</b></summary>
+<b> CabMaster:</b>
 
 Sublibraries are stored in xml in the following pattern:
 
@@ -69,9 +68,9 @@ When re-creating the libraries the library needs to be placed in the following p
 
 ./Library/CM-Cabinets/Parts.Qil
 
-</details>
 
-<details> <summary><b> ShapeMaster:</b></summary>
+
+<b> ShapeMaster:</b>
 
 Sublibraries are stored in xml in the following pattern:
 
@@ -83,7 +82,7 @@ Library/System/SubLib/SM-Flaps/SM-Flaps.xml
 When re-creating the libraries the library needs to be placed in the following pattern:
 
 Library/System/SubLib/SM-Flaps.qil
-</details>
+
 
 Once the blank libraries are in place an automation server script can be run to import the XML into each of the libraries, 
 
