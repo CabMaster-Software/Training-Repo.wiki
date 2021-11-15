@@ -3,9 +3,14 @@
 ## Importing From Scratch
 Once you have cloned the initial files from GitHub, a new library will need to be created for each library.
 
-You can achieve this by copying a blank library into the same structure as xml with the follwing differences:
+You can achieve this by copying a blank library into the same structure as xml with the following differences:
 
-**CabMaster:**
+
+
+<details>
+ <summary>**CabMaster:**</summary>
+
+
 Sublibraries are stored in xml in the following pattern:
 
 ./Library/Sublibraries/Sublibrary folder name/LibraryName/Libraryname.xml
@@ -18,7 +23,7 @@ When re-creating the libraries the library needs to be placed in the following p
 
 ./Library/CM-Cabinets/Parts.Qil
 
-
+</details>
 
 
 
