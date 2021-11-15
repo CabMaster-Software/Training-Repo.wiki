@@ -38,3 +38,7 @@ It behaves as your own personal git repository and allows you to work without af
 Your branch should now be created and checked out, any work you do and commit will be commited to the currently checked out branch.
 
 When pushing your changes the new branch will be created on the remote repository
+
+![example3](https://user-images.githubusercontent.com/69665113/141863439-bdc8b371-eacf-4fdd-be9a-f4f2a4c9a075.gif)
+> Steps 1-6
+
