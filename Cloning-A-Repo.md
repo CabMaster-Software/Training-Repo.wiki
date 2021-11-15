@@ -25,4 +25,5 @@
 
 Navigating to the folder you selected will now contain the files from the repository.
 
+![example4](https://user-images.githubusercontent.com/69665113/141863780-c47038d0-14c3-4100-9785-9ae41d13a4ac.gif)
 
