@@ -4,10 +4,10 @@ Welcome to the Training-Repo wiki!
 
 1. Cloning a repository
 
-> See: [Cloning a repo](../Cloning-A-Repo)
+> See: [Cloning a repo](./Cloning-A-Repo)
 
 2. Importing into CabMaster
-> See: [Importing into CabMaster](../Importing-Into-CabMaster)
+> See: [Importing into CabMaster](./Importing-Into-CabMaster)
 
 3. Creating a Branch
 
