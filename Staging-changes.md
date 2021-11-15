@@ -26,5 +26,4 @@ Staging a change is a way of confirming the changes you made, prior to committin
 
 > ❗ Note discarded changes are deleted, make sure you really want to discard them or you will need to re-export.
 
-
-
+![example5](https://user-images.githubusercontent.com/69665113/141867722-37440e40-bbb9-4c5d-8c46-d9ef50271c52.gif)
