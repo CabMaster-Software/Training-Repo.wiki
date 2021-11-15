@@ -1,11 +1,11 @@
 # What is A Branch
 
 A branch allows you to do work on the library (or documentation) without editing the current release.
-It behaves as your own personal git repository and allows you to work without effecting others.
+It behaves as your own personal git repository and allows you to work without affecting others.
 
 > for more information what a branch is see [here](https://www.atlassian.com/git/tutorials/using-branches)
 
-#Creating A Branch
+# Creating A Branch
 
 1. Right Click on main in the branches and check it out 
 
