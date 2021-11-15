@@ -16,7 +16,7 @@ To save the exported settings as defaults the save as default button can be used
 
 ## Changing a Cabinet
 
-When changing properties or sections that are not imported in a cabinet or item a shortcut can be used that avoids re-exporting the entire library.
+When changing properties or sections that are not imported in a cabinet or item, a shortcut can be used that avoids re-exporting the entire library.
 
 ### Steps:
 
@@ -36,13 +36,13 @@ When changing a library property it is recommended that you re-export the whole 
 
 ### Steps:
 
-1. make the change you want to the library
+1. Make the change you want to the library
 
-2. save the library
+2. Save the library
 
-3. do a full export of the library
+3. Do a full export of the library
 
-4. stage and commit only the changes you wanted to make.
+4. Stage and commit only the changes you wanted to make
 
 ![example2](https://user-images.githubusercontent.com/69665113/141861758-4a60b548-2052-4e77-b3ed-7ce6f5539602.gif)
 
