@@ -17,10 +17,10 @@
 
 ![image](https://user-images.githubusercontent.com/69665113/141710372-88577c57-2a04-4265-a444-c045bc423612.png)
 
-5. Select where you want the repository
+5. Select where you want the repository to be stored on your computer
 
 ![image](https://user-images.githubusercontent.com/69665113/141710476-fc327972-68f8-4b1a-a2e3-1d9efa2ed3a0.png)
 
 6. Hit clone!
 
-Navigating to the you selected will now contain the files from the repository.
+Navigating to the folder you selected will now contain the files from the repository.
