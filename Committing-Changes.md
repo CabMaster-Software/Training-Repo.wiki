@@ -25,3 +25,7 @@ To move the committed changes to the remote repository you need to [push your ch
 4. Commit the changes
 
 ![image](https://user-images.githubusercontent.com/69665113/141869926-c3b78f98-0921-4059-a2f2-a03da2975aef.png)
+
+
+![example6](https://user-images.githubusercontent.com/69665113/141870106-2b3c87f0-596a-4563-b1ba-d1341f1757b0.gif)
+> steps 1-4
