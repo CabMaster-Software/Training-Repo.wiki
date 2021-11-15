@@ -29,7 +29,7 @@ It behaves as your own personal git repository and allows you to work without af
 
 ![image](https://user-images.githubusercontent.com/69665113/141722821-06df1073-6854-4d02-9651-5ad610cc0ea0.png)
 
-6. click on create and checkout 
+6. Click on create and checkout 
 
 ![image](https://user-images.githubusercontent.com/69665113/141722897-660bb63f-0910-4818-981c-882a53dc3351.png)
 
