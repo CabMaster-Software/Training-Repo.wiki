@@ -3,6 +3,49 @@
 ## Importing From Scratch
 Once you have cloned the initial files from GitHub, a new library will need to be created for each library.
 
+A sample powershell script to do this is below : 
+
+##### CMLibraryCopy.ps1
+```
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\ModelDoors.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\extras.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\modeldoors8.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Parts1.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Convertparts.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\cm-cabinets\convert-juw01a.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Convert.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\PartsParts.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\InteriorParts.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Labour.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Extrusions.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Parts.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Parts-s.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Rails.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Pulls.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\DOORS.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\DOORS7.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\PartsImport.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\PartsMulti.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\RobeImport.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\KickBoard.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Leg.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Interior.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Benchtops.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\Carcass.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\FarmerParts.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\SpecialImports.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Farmers.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Robes.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Parts.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Sinks.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Design.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-FaceFrame\FFParts.qil" -Recurse -Force
+Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-FaceFrame\Frames.qil" -Recurse -Force
+```
+> 💡 note the folders must exist for this script to run correctly
+
+
 You can achieve this by copying a blank library (qil) into the same structure as xml with the following differences:
 
 
