@@ -5,7 +5,9 @@ Once you have cloned the initial files from GitHub, a new library will need to b
 
 A sample powershell script to do this is below : 
 
-##### CMLibraryCopy.ps1
+
+<details> <summary><b> CMLibraryCopy.ps1</b></summary>
+
 ```
 Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\ModelDoors.qil" -Recurse -Force
 Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-Cabinets\extras.qil" -Recurse -Force
@@ -43,6 +45,9 @@ Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO 
 Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-FaceFrame\FFParts.qil" -Recurse -Force
 Copy-Item -Path "PATH TO BLANK LIBRARY\Blank Library.qil" -Destination "PATH TO CM DIRECTORY\CM-FaceFrame\Frames.qil" -Recurse -Force
 ```
+
+</details>
+
 > 💡 note the folders must exist for this script to run correctly
 
 
@@ -84,7 +89,9 @@ Once the blank libraries are in place an automation server script can be run to 
 
 An example of such script is below:
 
-##### Cm-Cabinets Import.qas
+
+<details> <summary><b> Cm-Cabinets Import.qas</b></summary>
+
 ```
 1QCM-Cabinets\extras|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\extras\extras.xml;
 1QCM-Cabinets\ModelDoors|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\ModelDoors\ModelDoors.xml;
@@ -121,6 +128,8 @@ An example of such script is below:
 1QCM-FaceFrame\FFParts|__YourRepoPathHere__\Library\SubLibraries\FaceFrame\FFParts\FFParts.xml;
 1QCM-FaceFrame\Frames|__YourRepoPathHere__\Library\SubLibraries\FaceFrame\Frames\Frames.xml;
 ```
+
+</details>
 
 
 
