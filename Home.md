@@ -2,9 +2,12 @@ Welcome to the Training-Repo wiki!
 
 ## Topics Covered
 
-1. cloning a repository
+1. Cloning a repository
+
+> See: [Cloning a repo](../Cloning-A-Repo)
 
 2. Importing into CabMaster
+> See: [Importing into CabMaster](../Importing-Into-CabMaster)
 
 3. Creating a Branch
 
