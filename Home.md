@@ -27,6 +27,12 @@ Welcome to the Training-Repo wiki!
 
 7. Pushing changes
 
+> See: [Pushing Changes](./Pushing-Changes)
+
 8. Creating a pull request
 
+> See: [Creating a pull request](./Creating-a-pull-request)
+
 9. Merging a pull Request
+
+> See: [Creating a pull request](./Merging-a-pull-Request)
