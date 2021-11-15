@@ -39,7 +39,7 @@ Library/System/SubLib/SM-Flaps.qil
 
 Once the blank libraries are in place an automation server script can be run to import the XML into each of the libraries, 
 
-an example of such script is below:
+An example of such script is below:
 
 ##### Cm-Cabinets Import.qas
 ```
@@ -69,6 +69,7 @@ an example of such script is below:
 1QCM-Cabinets\Benchtops|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Benchtops\Benchtops.xml;
 1QCM-Cabinets\Carcass|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Carcass\Carcass.xml;
 1QCM-Cabinets\FarmerParts|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\FarmerParts\FarmerParts.xml;
+1QCM-Cabinets\SpecialImports|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\SpecialImports\SpecialImports.xml;
 1QCM-Farmers|__YourRepoPathHere__\Library\CM-Farmers\CM-Farmers.xml;
 1QCM-Robes|__YourRepoPathHere__\Library\CM-Robes\CM-Robes.xml;
 1QCM-Parts|__YourRepoPathHere__\Library\CM-Parts\CM-Parts.xml;
@@ -82,5 +83,5 @@ an example of such script is below:
 
 ## Importing into an existing setup
 
-when importing into an existing setup follow the steps above, if no answers, sections or cabinets were deleted you can skip the step of creating blank qils, however if there were deletions it is important to start with blank libraries as the QAS scripts only support merging.
+When importing into an existing setup, follow the steps above. If no answers, sections or cabinets were deleted you can skip the step of creating blank qils, however if there were deletions it is important to start with blank libraries as the QAS scripts only support merging.
 
