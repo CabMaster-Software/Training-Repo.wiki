@@ -28,7 +28,7 @@ When re-creating the libraries the library needs to be placed in the following p
 Sublibraries are stored in xml in the following pattern:
 
 ./Library/System/SubLib/LibraryName/LibraryName.xml
-e.g the parts library:
+e.g the SM-Flaps library:
 
 Library/System/SubLib/SM-Flaps/SM-Flaps.xml
 
