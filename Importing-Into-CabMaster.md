@@ -37,6 +37,47 @@ When re-creating the libraries the library needs to be placed in the following p
 Library/System/SubLib/SM-Flaps.qil
 </details>
 
+Once the blank libraries are in place an automation server script can be run to import the XML into each of the libraries, 
+
+an example of such script is below:
+
+##### Cm-Cabinets Import.qas
+```
+1QCM-Cabinets\extras|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\extras\extras.xml;
+1QCM-Cabinets\ModelDoors|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\ModelDoors\ModelDoors.xml;
+1QCM-Cabinets\modeldoors8|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\modeldoors8\modeldoors8.xml;
+1QCM-Cabinets\Parts1|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Parts1\Parts1.xml;
+1QCM-Cabinets\Convertparts|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Convertparts\Convertparts.xml;
+1QCM-Cabinets\Convert-JUW01a|__YourRepoPathHere__\Library\sublibraries\cm-cabinets\Convert-JUW01a\convert-juw01a.xml
+1QCM-Cabinets\Convert|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Convert\Convert.xml;
+1QCM-Cabinets\PartsParts|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\PartsParts\PartsParts.xml;
+1QCM-Cabinets\InteriorParts|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\InteriorParts\InteriorParts.xml;
+1QCM-Cabinets\Labour|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Labour\Labour.xml;
+1QCM-Cabinets\Extrusions|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Extrusions\Extrusions.xml;
+1QCM-Cabinets\Parts|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Parts\Parts.xml;
+1QCM-Cabinets\Parts-S|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Parts-s\Parts-s.xml;
+1QCM-Cabinets\Rails|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Rails\Rails.xml;
+1QCM-Cabinets\Pulls|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Pulls\Pulls.xml;
+1QCM-Cabinets\DOORS|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\DOORS\DOORS.xml;
+1QCM-Cabinets\DOORS7|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\DOORS7\DOORS7.xml;
+1QCM-Cabinets\PartsImport|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\PartsImport\PartsImport.xml;
+1QCM-Cabinets\PartsMulti|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\PartsMulti\PartsMulti.xml;
+1QCM-Cabinets\RobeImport|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\RobeImport\RobeImport.xml;
+1QCM-Cabinets\KickBoard|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\KickBoard\KickBoard.xml;
+1QCM-Cabinets\Leg|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Leg\Leg.xml;
+1QCM-Cabinets\Interior|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Interior\Interior.xml;
+1QCM-Cabinets\Benchtops|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Benchtops\Benchtops.xml;
+1QCM-Cabinets\Carcass|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\Carcass\Carcass.xml;
+1QCM-Cabinets\FarmerParts|__YourRepoPathHere__\Library\SubLibraries\CM-Cabinets\FarmerParts\FarmerParts.xml;
+1QCM-Farmers|__YourRepoPathHere__\Library\CM-Farmers\CM-Farmers.xml;
+1QCM-Robes|__YourRepoPathHere__\Library\CM-Robes\CM-Robes.xml;
+1QCM-Parts|__YourRepoPathHere__\Library\CM-Parts\CM-Parts.xml;
+1QCM-Sinks|__YourRepoPathHere__\Library\CM-Sinks\CM-Sinks.xml;
+1QCM-Cabinets|__YourRepoPathHere__\Library\CM-Cabinets\CM-Cabinets.xml;
+1QCM-FaceFrame\FFParts|__YourRepoPathHere__\Library\SubLibraries\FaceFrame\FFParts\FFParts.xml;
+1QCM-FaceFrame\Frames|__YourRepoPathHere__\Library\SubLibraries\FaceFrame\Frames\Frames.xml;
+```
+
 
 
 ## Importing into an existing setup
