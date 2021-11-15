@@ -7,9 +7,9 @@ It behaves as your own personal git repository and allows you to work without af
 
 # Creating A Branch
 
-1. Right Click on main in the branches and check it out 
+1. Right Click on main in the origin branches and check it out 
 
-![image](https://user-images.githubusercontent.com/69665113/141722751-abdb9611-a5be-45b2-aa23-03a22e93f342.png)
+![image](https://user-images.githubusercontent.com/69665113/141725142-cdfb63d5-0217-4995-b4c6-49921250e258.png)
 
 2. Right click on the Main branch in fork
 
@@ -21,7 +21,7 @@ It behaves as your own personal git repository and allows you to work without af
 ![image](https://user-images.githubusercontent.com/69665113/141722491-29a6cbce-59ea-48ba-b4a6-12adbb719ba2.png)
 
 
-4. Enter your new branch name (e.g FixForBrokenY)
+4. Enter your new branch name (e.g FixForBrokenX)
 
 ![image](https://user-images.githubusercontent.com/69665113/141722368-92b817dc-d6d4-4dd6-9b7f-bd96ec3f0c7c.png)
 
