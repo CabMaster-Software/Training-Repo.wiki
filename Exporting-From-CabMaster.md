@@ -1,7 +1,7 @@
 # Exporting From CabMaster
 In order to work on git, CabMaster's files need to be exported into xml.
 
-Using to following settings outputs each cabinet as a separate file with all fields present:
+Using the following settings outputs each cabinet as a separate file with all fields present:
 
 ![image](https://user-images.githubusercontent.com/69665113/141727491-5f66612e-66a9-4332-8bf4-edb377d50710.png)
 
