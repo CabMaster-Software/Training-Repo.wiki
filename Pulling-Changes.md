@@ -25,4 +25,8 @@
 
 ## Pull Vs Fetch
 
+Fetching gets the latest set of changes from the remote server, it will show this in the git tree as content ahead of your local branch
 
+![image](https://user-images.githubusercontent.com/69665113/141887231-817b457f-3c26-488e-8274-214447df493f.png)
+
+if you are unsure if there are new changes fetching is a good way to ensure you have the latest copy of the remote.
