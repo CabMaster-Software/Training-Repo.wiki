@@ -6,3 +6,5 @@ When you have completed your work and are ready for someone to test it and have 
 
 
 ## Steps:
+
+1. Make sure you have [pushed](./Pushing-Changes) all the changes in your branch 
