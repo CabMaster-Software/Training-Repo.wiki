@@ -36,7 +36,10 @@ Welcome to the Training-Repo wiki!
 9. Merging a pull Request
 
 > See: [Merging a pull request](./Merging-a-pull-Request)
+ 
+10. Pulling new changes
 
+> See: [Pulling changes](./pull)
 
 ## Git WorkFlow 
 
