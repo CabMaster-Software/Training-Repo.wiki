@@ -35,4 +35,4 @@ Welcome to the Training-Repo wiki!
 
 9. Merging a pull Request
 
-> See: [Creating a pull request](./Merging-a-pull-Request)
+> See: [Merging a pull request](./Merging-a-pull-Request)
