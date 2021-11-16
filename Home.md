@@ -36,3 +36,8 @@ Welcome to the Training-Repo wiki!
 9. Merging a pull Request
 
 > See: [Merging a pull request](./Merging-a-pull-Request)
+
+
+## Git WorkFlow 
+
+![highlevelgit drawio (2)](https://user-images.githubusercontent.com/69665113/141875907-95d5ba64-3140-4813-b08c-95d84d516c08.png)
