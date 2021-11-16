@@ -39,7 +39,7 @@ Welcome to the Training-Repo wiki!
  
 10. Pulling new changes
 
-> See: [Pulling changes](./pull)
+> See: [Pulling changes](./Pulling-Changes)
 
 ## Git WorkFlow 
 
