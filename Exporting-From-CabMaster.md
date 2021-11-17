@@ -7,6 +7,10 @@ Using the following settings outputs each cabinet as a separate file with all fi
 
 > it is recommended that a full export is used when exporting for git, this ensures that the content exported always matches what is on git.
 
+Ensure that you are exporting as xml
+
+![image](https://user-images.githubusercontent.com/69665113/142299074-3a0724de-4ad9-4d4e-aa93-6bcd66a7da1c.png)
+
 To save the exported settings as defaults the save as default button can be used or the registry key ExportFiltersDefault can be set to :
 
 ```
